@@ -1,0 +1,57 @@
+PS C:\Users\mugit> mkdir git_challenge
+PS C:\Users\mugit> cd git_challenge
+PS C:\Users\mugit\git_challenge> git init
+Initialized empty Git repository in C:/Users/mugit/git_challenge/.git/
+PS C:\Users\mugit\git_challenge> git commit -m "Hello,word!追加"
+On branch main
+
+Initial commit
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        hello_world.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\mugit\git_challenge> git commit -m "こんにちは、世界追加"
+On branch main
+
+Initial commit
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        hello_world.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\mugit\git_challenge> git status                          
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        hello_world.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\mugit\git_challenge> git add .
+PS C:\Users\mugit\git_challenge> git commit -m "Hello,word!追加"     
+[main (root-commit) 1f696a2] Hello,word!追加
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+PS C:\Users\mugit\git_challenge> git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   hello_world.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\mugit\git_challenge> git add .
+PS C:\Users\mugit\git_challenge> git commit -m "こんにちは、世界追加"
+[main d0aace9] こんにちは、世界追加
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+PS C:\Users\mugit\git_challenge> git status
+On branch main
+nothing to commit, working tree clean
+PS C:\Users\mugit\git_challenge> git log --oneline
+d0aace9 (HEAD -> main) こんにちは、世界追加
+1f696a2 Hello,word!追加
